@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms regulus_goldcrest_validator_reentrancy_blocked
+#print axioms regulus_goldcrest_validator_underpaid_rejected
+#print axioms regulus_goldcrest_validator_zero_owner_rejected
+#print axioms regulus_goldcrest_validator_mint_preserves_cap
+#print axioms regulus_goldcrest_validator_mint_conserves_supply_diff
+end LeanVerify
